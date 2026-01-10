@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+#bootdev
+game_state.jsonl
